@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>e-tiga</title>
+    <link
+      rel="preload"
+      href="https://fonts.gstatic.com/s/poppins/v21/pxiEyp8kv8JHgFVrJJfecnFHGPc.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+    <!--swiper-->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+JP:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <header class="header">
+        <div class="header-inner">
+          <h1 class="header__logo">
+            <a href="">
+              <img src="./img/etiga-logo.png" alt="" />
+            </a>
+          </h1>
+          <nav class="header__nav">
+            <a href="#about" class="header__link header-link">e-tigaとは</a>
+            <a href="#how-to-use" class="header__link">ご利用の流れ</a>
+            <a href="#price__plan" class="header__link">プラン</a>
+            <a href="#company" class="header__link">運営会社</a>
+            <a href="#entry" class="header__button button">無料で登録</a>
+          </nav>
+          <button id="js-drawer-icon" class="header__open drawer-icon">
+            <span class="drawer-icon__bar"></span>
+            <span class="drawer-icon__bar"></span>
+            <span class="drawer-icon__bar"></span>
+          </button>
+        </div>
+      </header>
+
+      <!--drawer-->
+      <div class="drawer__content" id="js-drawer-content">
+        <nav class="drawer__nav">
+          <div class="drawer__logo">
+            <img src="./img/etiga-logo-w.png" alt="" />
+          </div>
+          <ul class="drawer__lists">
+            <li class="drawer__list">
+              <a href="#about" class="drawer__link">e-tigaとは</a>
+            </li>
+            <li class="drawer__list">
+              <a href="#how-to-use" class="drawer__link">ご利用の流れ</a>
+            </li>
+            <li class="drawer__list">
+              <a href="#price__plan" class="drawer__link">プラン</a>
+            </li>
+            <li class="drawer__list">
+              <a href="#company" class="drawer__link">運営会社</a>
+            </li>
+              <li class="drawer__list">
+    <a href="#entry" class="drawer__link">無料で登録</a>
+  </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+
+    <!-- fv -->
+    <div class="fv">
+      <div class="fv__inner">
+        <div class="fv__image">
+          <picture class="fv__image-pc">
+            <source
+              media="(min-width: 768px)"
+              srcset="./img/first-view-pc.png"
+            />
+            <img src="./img/sp/first-view-sp.png" alt="" />
+          </picture>
+        </div>
+        <div class="fv__content">
+          <h1 class="fv__logo">
+            <img src="./img/etiga-logo.png" alt="" />
+          </h1>
+          <h2 class="fv__title">会社の「チーム力」を強化する</h2>
+          <div class="fv__text">
+            誰でも簡単らくらくに、<br />スケジュールや名刺をデジタル化。<br />チームの管理をよりスピーディーに円滑にします。
+          </div>
+          <div class="fv__button button">無料で登録</div>
+        </div>
+      </div>
+    </div>
+
+    <section class="card">
+      <div class="card__inner">
+        <div class="card__heading heading">
+          <h1 class="heading-en">BLOG</h1>
+          <h2 class="heading-ja">ブログ</h2>
+        </div>
+        <div class="card__wrapper">
+          <div class="card__content">
+            <div class="card__image">
+              <img src="./img/blog-img1.png" alt="" />
+            </div>
+            <div class="card__body">
+              <div class="card__title">タイトルタイトル</div>
+              <div class="card__text">
+                テキストテキストテキストテキストテキストテキストテキストテキストテキスト
+              </div>
+            </div>
+          </div>
+          <div class="card__content">
+            <div class="card__image">
+              <img src="./img/blog-img2.png" alt="" />
+            </div>
+            <div class="card__body">
+              <div class="card__title">タイトルタイトル</div>
+              <div class="card__text">
+                テキストテキストテキストテキストテキストテキストテキストテキストテキスト
+              </div>
+            </div>
+          </div>
+          <div class="card__content">
+            <div class="card__image">
+              <img src="./img/blog-img3.png" alt="" />
+            </div>
+            <div class="card__body">
+              <div class="card__title">タイトルタイトル</div>
+              <div class="card__text">
+                テキストテキストテキストテキストテキストテキストテキストテキストテキスト
+              </div>
+            </div>
+          </div>
+          <div class="card__content">
+            <div class="card__image">
+              <img src="./img/blog-img4.png" alt="" />
+            </div>
+            <div class="card__body">
+              <div class="card__title">タイトルタイトル</div>
+              <div class="card__text">
+                テキストテキストテキストテキストテキストテキストテキストテキストテキスト
+              </div>
+            </div>
+          </div>
+          <div class="card__content">
+            <div class="card__image">
+              <img src="./img/blog-img5.png" alt="" />
+            </div>
+            <div class="card__body">
+              <div class="card__title">タイトルタイトル</div>
+              <div class="card__text">
+                テキストテキストテキストテキストテキストテキストテキストテキストテキスト
+              </div>
+            </div>
+          </div>
+          <div class="card__content">
+            <div class="card__image">
+              <img src="./img/blog-img6.png" alt="" />
+            </div>
+            <div class="card__body">
+              <div class="card__title">タイトルタイトル</div>
+              <div class="card__text">
+                テキストテキストテキストテキストテキストテキストテキストテキストテキスト
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="card__button button">
+          <a href="#">ブログ一覧へ</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="news">
+      <div class="news__inner">
+        <div class="news__card">
+          <h2 class="news__heading heading-en">NEWS</h2>
+          <div class="news__lists">
+            <a href="" class="news__list news-link is-news">
+              <div class="news-link__meta">
+                <time class="news__date">2022年12月15日</time>
+                <h3 class="news__text">年末年始について</h3>
+              </div>
+            </a>
+            <a href="" class="news__list news-link">
+              <div class="news-link__meta">
+                <time class="news__date">2022年12月10日</time>
+                <h3 class="news__text">
+                  チームマーケティングプランでフル活用。マーケティング部長に聞いたe-toraの活用方法とは。チームマーケティングプランでフル活用。マーケティング部長に聞いたe-toraの活用方法とは。
+                </h3>
+              </div>
+            </a>
+            <a href="" class="news__list news-link">
+              <div class="news-link__meta">
+                <time class="news__date">2022年9月1日</time>
+                <h3 class="news__text">
+                  商談効率アップ！セミナーを開催します。
+                </h3>
+              </div>
+            </a>
+            <a href="" class="news__list news-link">
+              <div class="news-link__meta">
+                <time class="news__date">2022年8月1日</time>
+                <h3 class="news__text">営業時間の変更について</h3>
+              </div>
+            </a>
+            <a href="" class="news__list news-link">
+              <div class="news-link__meta">
+                <time class="news__date">2022年6月1日</time>
+                <h3 class="news__text">e-tiga出張無料体験会を実施致します。</h3>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!--pageネーション-->
+        <div class="pagenation__container">
+          <div class="pagination-wrapper">
+            <ul class="Pagination">
+              <li class="Pagination-Item">
+                <a class="Pagination-Item-Link" href="/pages/1/">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="Pagination-Item-Link-Icon"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M11 19l-7-7 7-7m8 14l-7-7 7-7"
+                    />
+                  </svg>
+                </a>
+              </li>
+              <li class="Pagination-Item">
+                <a class="Pagination-Item-Link" href="/pages/1/"
+                  ><span>1</span></a
+                >
+              </li>
+              <li class="Pagination-Item">
+                <a class="Pagination-Item-Link isActive" href="/pages/2/"
+                  ><span>2</span></a
+                >
+              </li>
+              <li class="Pagination-Item">
+                <a class="Pagination-Item-Link" href="/pages/3/"
+                  ><span>3</span></a
+                >
+              </li>
+              <li class="Pagination-Item">
+                <a class="Pagination-Item-Link" href="/pages/4/"
+                  ><span>4</span></a
+                >
+              </li>
+              <li class="Pagination-Item">
+                <a class="Pagination-Item-Link" href="/pages/5/"
+                  ><span>5</span></a
+                >
+              </li>
+              <li class="Pagination-Item">
+                <a class="Pagination-Item-Link" href="/pages/5/">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="Pagination-Item-Link-Icon"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M13 5l7 7-7 7M5 5l7 7-7 7"
+                    />
+                  </svg>
+                </a>
+              </li>
+            </ul>
+            <div class="view-all">全てみる</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="concept">
+      <div class="concept__inner">
+        <div class="concept__content">
+          <div class="concept__image">
+            <img src="./img/concept-img.png" alt="" />
+          </div>
+          <div class="concept__article">
+            <h2 class="concept__title">
+              名刺作成から、<br />
+              スケジュール管理、<br />
+              経理までを簡単スピーディーに。
+            </h2>
+            <p class="concept__text">
+              誰でも簡単らくらくに、スケジュールや名刺をデジタル化。チームの管理をよりスピーディーに円滑にします。誰でも簡単らくらくに、スケジュールや名刺をデジタル化。チームの管理をよりスピーディーに円滑にします。誰でも簡単らくらくに、
+            </p>
+            <div class="concept__button button">詳細・できることへ</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seminar">
+      <div class="seminar__inner">
+        <div class="seminar__heading heading">
+          <h1 class="heading-en">SEMINAR</h1>
+          <h2 class="heading-ja">セミナー</h2>
+        </div>
+        <div class="seminar__content">
+          <ul class="seminar__lists">
+            <li class="seminar__list">
+              <div class="seminar__image">
+                <img src="./img/seminar-img.png" alt="" />
+              </div>
+              <div class="seminar__article">
+                <time class="seminar__article-date" datetime="2024-02-08"
+                  >2024.02.08</time
+                >
+                <h2 class="seminar__title">
+                  マーケティングセミナーを開催します。
+                </h2>
+                <p class="seminar__text">
+                  ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。
+                </p>
+                <div class="seminar__link">
+                  <a href="記事の詳細URL" class="seminar__link-detail"
+                    >詳細を見る</a
+                  >
+                </div>
+              </div>
+            </li>
+            <li class="seminar__list">
+              <div class="seminar__image">
+                <img src="./img/seminar-img.png" alt="" />
+              </div>
+              <div class="seminar__article">
+                <time class="seminar__article-date" datetime="2024-02-08"
+                  >2024.02.08</time
+                >
+                <h2 class="seminar__title">
+                  マーケティングセミナーを開催します。
+                </h2>
+                <p class="seminar__text">
+                  ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。
+                </p>
+                <div class="seminar__link">
+                  <a href="記事の詳細URL" class="seminar__link-detail"
+                    >詳細を見る</a
+                  >
+                </div>
+              </div>
+            </li>
+            <li class="seminar__list">
+              <div class="seminar__image">
+                <img src="./img/seminar-img.png" alt="" />
+              </div>
+              <div class="seminar__article">
+                <time class="seminar__article-date" datetime="2024-02-08"
+                  >2024.02.08</time
+                >
+                <h2 class="seminar__title">
+                  マーケティングセミナーを開催します。
+                </h2>
+                <p class="seminar__text">
+                  ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。ここに抜粋が入ります。
+                </p>
+                <div class="seminar__link">
+                  <a href="記事の詳細URL" class="seminar__link-detail"
+                    >詳細を見る</a
+                  >
+                </div>
+              </div>
+            </li>
+          </ul>
+          <div class="seminar__button button">
+            <a href="">セミナ一覧へ</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--cta-->
+    <div class="cta">
+      <div class="cta__inner">
+        <div class="cta__title">まずは無料お試し</div>
+        <div class="cta__text">ライトプランなら無料でお使いいただけます。</div>
+        <a href="#entry" class="cta__button button">お申し込み</a>
+      </div>
+    </div>
+
+    <!--price-->
+
+    <div class="price" id="price__plan">
+      <div class="price__inner">
+        <div class="price__heading heading">
+          <h1 class="heading-en">PRICE</h1>
+          <h2 class="heading-ja">料金</h2>
+        </div>
+        <div class="price__wrapper">
+          <div class="price__content">
+            <table class="price__compare">
+              <caption>
+                <span class="price__plan">ライトプラン</span
+                ><br />
+                <span class="price__title">無料</span>
+              </caption>
+              <tbody>
+                <tr>
+                  <th>人数</th>
+                  <td>3人</td>
+                </tr>
+                <tr>
+                  <th>電話サポート</th>
+                  <td>なし</td>
+                </tr>
+                <tr>
+                  <th>名刺作成</th>
+                  <td>月2枚まで</td>
+                </tr>
+                <tr>
+                  <th>サポート1</th>
+                  <td>なし</td>
+                </tr>
+                <tr>
+                  <th>サポート2</th>
+                  <td>なし</td>
+                </tr>
+                <tr>
+                  <th>サポート3</th>
+                  <td>なし</td>
+                </tr>
+              </tbody>
+            </table>
+            <a href="#entry" class="price__entry button">お申込み</a>
+          </div>
+
+          <div class="price__content">
+            <table class="price__compare">
+              <caption>
+                <span class="price__plan">スタンダードプラン</span
+                ><br />
+                <span class="price__title">
+                  <span class="price__period">月</span>
+                  <span class="price__amount">980</span>
+                  <span class="price__currency">円</span>
+                </span>
+              </caption>
+              <tbody>
+                <tr>
+                  <th>人数</th>
+                  <td>20人</td>
+                </tr>
+                <tr>
+                  <th>電話サポート</th>
+                  <td>なし</td>
+                </tr>
+                <tr>
+                  <th>名刺作成</th>
+                  <td>月15枚まで</td>
+                </tr>
+                <tr>
+                  <th>サポート1</th>
+                  <td>あり</td>
+                </tr>
+                <tr>
+                  <th>サポート2</th>
+                  <td>なし</td>
+                </tr>
+                <tr>
+                  <th>サポート3</th>
+                  <td>なし</td>
+                </tr>
+              </tbody>
+            </table>
+            <a href="#entry" class="price__entry button">お申込み</a>
+          </div>
+
+          <div class="price__content">
+            <table class="price__compare">
+              <caption>
+                <span class="price__plan">プロプラン</span
+                ><br />
+                <span class="price__title">
+                  <span class="price__period">月</span>
+                  <span class="price__amount">2,480</span>
+                  <span class="price__currency">円</span>
+                </span>
+              </caption>
+              <tbody>
+                <tr>
+                  <th>人数</th>
+                  <td>無制限</td>
+                </tr>
+                <tr>
+                  <th>電話サポート</th>
+                  <td>無制限</td>
+                </tr>
+                <tr>
+                  <th>名刺作成</th>
+                  <td>無制限</td>
+                </tr>
+                <tr>
+                  <th>サポート1</th>
+                  <td>あり</td>
+                </tr>
+                <tr>
+                  <th>サポート2</th>
+                  <td>あり</td>
+                </tr>
+                <tr>
+                  <th>サポート3</th>
+                  <td>あり</td>
+                </tr>
+              </tbody>
+            </table>
+            <a href="#entry" class="price__entry button">お申込み</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--QA-->
+    <section class="qa">
+      <div class="qa__inner">
+        <div class="qa__title">
+          <div class="qa__heading heading">
+            <h1 class="heading-en">Q&A</h1>
+          </div>
+        </div>
+
+        <div class="qa__boxes">
+          <div class="qa__box qa-box is-open">
+            <button type="button" class="qa-box__head js-accordion">
+              <span class="qa-box__head-icon">Q</span>
+              <span class="qa-box__head-text">ここにテキストが入ります。</span>
+            </button>
+            <div class="qa-box__body" style="display: block">
+              <div class="qa-box__a">
+                <span class="qa-box__a-text"
+                  >ここにテキストが入ります。ここにテキストが入ります。ここにテキストが入ります。ここにテキストが入ります。ここにテキストが入ります。ここにテキストが入ります。</span
+                >
+              </div>
+            </div>
+          </div>
+          <div class="qa__box qa-box">
+            <button type="button" class="qa-box__head js-accordion">
+              <span class="qa-box__head-icon">Q</span>
+              <span class="qa-box__head-text">ここにテキストが入ります。</span>
+            </button>
+            <div class="qa-box__body">
+              <div class="qa-box__a">
+                <span class="qa-box__a-text"
+                  >ここにテキストが入ります。ここにテキストが入ります。ここにテキストが入ります。ここにテキストが入ります。ここにテキストが入ります。ここにテキストが入ります。</span
+                >
+              </div>
+            </div>
+          </div>
+          <div class="qa__box qa-box">
+            <button type="button" class="qa-box__head js-accordion">
+              <span class="qa-box__head-icon">Q</span>
+              <span class="qa-box__head-text"
+                >ここにテキストが入ります。ここにテキストが入ります。ここにテキストが入ります。ここにテキストが入ります。ここにテキストが入ります。ここにテキストが入ります。</span
+              >
+            </button>
+            <div class="qa-box__body">
+              <div class="qa-box__a">
+                <span class="qa-box__a-text"
+                  >ここにテキストが入ります。ここにテキストが入ります。ここにテキストが入ります。ここにテキストが入ります。ここにテキストが入ります。ここにテキストが入ります。</span
+                >
+              </div>
+            </div>
+          </div>
+          <div class="qa__box qa-box">
+            <button type="button" class="qa-box__head js-accordion">
+              <span class="qa-box__head-icon">Q</span>
+              <span class="qa-box__head-text">ここにテキストが入ります。</span>
+            </button>
+            <div class="qa-box__body">
+              <div class="qa-box__a">
+                <span class="qa-box__a-text"
+                  >ここにテキストが入ります。ここにテキストが入ります。ここにテキストが入ります。ここにテキストが入ります。ここにテキストが入ります。ここにテキストが入ります。</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--slider casestudy-->
+    <section class="casestudy">
+      <div class="casestudy__inner"></div>
+    </section>
+
+    <!--footer-->
+    <footer class="footer">
+      <div class="footer__inner">
+        <div class="footer__content" id="company">
+          <div class="footer__left">
+            <div class="footer__logo">
+              <img src="./img/etiga-logo-w.png" alt="" />
+            </div>
+            <p class="footer__address">住所：東京都〇〇区〇〇　〇〇ビル4階</p>
+            <p class="footer__telephone">TEL：0000-00-0000</p>
+            <p class="footer__fax">FAX：0000-00-0000</p>
+          </div>
+          <div class="footer__right">
+            <div class="footer__links">
+              <a href="お問い合わせページのURL">お問い合わせ</a>
+              <a href="プライバシーポリシーページのURL">プライバシーポリシー</a>
+              <a href="特定取引法ページのURL">特定商取引法</a>
+            </div>
+            <div class="footer__sns-icons">
+              <a href="SNS1のURL"
+                ><img src="./img/facebook.png" alt="SNS1"
+              /></a>
+              <a href="SNS2のURL"><img src="./img/twitter.png" alt="SNS2" /></a>
+              <a href="SNS3のURL"
+                ><img src="./img/instagram_2111463.png" alt="SNS3"
+              /></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <small class="footer__copyright"
+        >Copyright © 2023 デイトラ All rights reserved.
+      </small>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
